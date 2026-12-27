@@ -1,18 +1,24 @@
-// not understanding this mightve cost me the opportunity of a lifeitme. 
-// fuckingidiot. next time understand logic better. 
-// just praying to god that this didnt affect me . 
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-        int l=0,r=height.size()-1;
+        int n=height.size();
+
+
+        int l=0,r=n-1;
+
+        // maximize the area , ie maximize 
+        // b= r - l - 1 . sinze gaps are water , between 8& 0 , 7 is the gaps. 
+        // l = ? , for maximizing length, we need biggest tower. since len maximized already since starting from opp ends, now compare height and at each step calc max area. 
 
         int ans=0;
-        int water=0;
-        while(l<r ){
-            ans=max(ans, min(height[l],height[r]) * (r-l));
-            if(height[l]<height[r]) l++;
+        while(l<=r){
+            int breadth= r-l;
+            int length= min(height[r],height[l]);
+            ans=max(ans, length * breadth);
+            if(height[r] > height[l]) l++;
             else r--;
         }
         return ans;
+
     }
 };
