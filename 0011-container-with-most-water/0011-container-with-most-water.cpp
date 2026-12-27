@@ -7,7 +7,7 @@ public:
         int l=0,r=n-1;
 
         // maximize the area , ie maximize 
-        // b= r - l - 1 . sinze gaps are water , between 8& 0 , 7 is the gaps. 
+        // b= r - l . image is confsuing. each tower is 1 unit of breadth on the x axis
         // l = ? , for maximizing length, we need biggest tower. since len maximized already since starting from opp ends, now compare height and at each step calc max area. 
 
         int ans=0;
