@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AryanC19/Leetcode-24/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/AryanC19/Leetcode-24/tree/main/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AryanC19/Leetcode-24/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0542-01-matrix](https://github.com/AryanC19/Leetcode-24/tree/main/0542-01-matrix/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AryanC19/Leetcode-24/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
@@ -59,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/AryanC19/Leetcode-24/tree/main/0011-container-with-most-water/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/AryanC19/Leetcode-24/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AryanC19/Leetcode-24/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AryanC19/Leetcode-24/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -122,5 +124,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/AryanC19/Leetcode-24/tree/main/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AryanC19/Leetcode-24/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 <!---LeetCode Topics End-->
