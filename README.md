@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AryanC19/Leetcode-24/tree/main/0001-two-sum/) | Easy |
 | [0542-01-matrix](https://github.com/AryanC19/Leetcode-24/tree/main/0542-01-matrix/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AryanC19/Leetcode-24/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 | [1306-jump-game-iii](https://github.com/AryanC19/Leetcode-24/tree/main/1306-jump-game-iii/) | Medium |
@@ -114,5 +115,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AryanC19/Leetcode-24/tree/main/0001-two-sum/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AryanC19/Leetcode-24/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 <!---LeetCode Topics End-->
