@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AryanC19/Leetcode-24/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0278-first-bad-version](https://github.com/AryanC19/Leetcode-24/tree/main/0278-first-bad-version/) | Easy |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AryanC19/Leetcode-24/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -126,4 +127,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/AryanC19/Leetcode-24/tree/main/0011-container-with-most-water/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AryanC19/Leetcode-24/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/AryanC19/Leetcode-24/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
