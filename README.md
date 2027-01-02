@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0657-robot-return-to-origin](https://github.com/AryanC19/Leetcode-24/tree/main/0657-robot-return-to-origin/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/AryanC19/Leetcode-24/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/AryanC19/Leetcode-24/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2075-decode-the-slanted-ciphertext](https://github.com/AryanC19/Leetcode-24/tree/main/2075-decode-the-slanted-ciphertext/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AryanC19/Leetcode-24/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AryanC19/Leetcode-24/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -121,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AryanC19/Leetcode-24/tree/main/0001-two-sum/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/AryanC19/Leetcode-24/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AryanC19/Leetcode-24/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
